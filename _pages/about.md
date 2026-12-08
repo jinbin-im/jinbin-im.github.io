@@ -25,7 +25,7 @@ permalink: /
 
   <p>Additionally, I hold research interests and published works in <strong>Construction, Project, and Program Management</strong> as well as <strong>Energy Management and Policy</strong>, focusing on enhancing <strong>operational efficiency and sustainability within the built environment.</strong></p>
   
-  <p>My current research focuses on the requirement twin, a model that keeps track of what each stakeholder needs, and how firmly, as a building project changes. In my PhD, I automated spatial design revision through affective user requirement realignment using NLP and Optimal Transport theory to achieve minimal disruptive design changes within the BIM environment. I am now extending this to AI that learns spatial layouts and generates designs from requirements.</p>
+  <p>My current research focuses on <strong> the requirement twin, a model that keeps track of what each stakeholder needs, and how firmly, as a building project changes.</strong> I am now extending this to AI that learns spatial layouts and generates designs from requirements.</p>
   
   <p><strong>Moving forward, my research aims to:</strong></p>
   <p style="margin-left: 1.5rem; margin-bottom: 0.2rem;">• How to keep the requirements of multiple stakeholders in sync with BIM and construction data across the project life cycle?</p>
