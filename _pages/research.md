@@ -42,11 +42,11 @@ permalink: /research/
     </div>
   </div>
   
-  <!-- not submitted yet
+
   <div class="research-item">
-    <div class="author-co">Manuscript Completed</div>
+   <div class="badge-spacer"></div>
     <div class="research-content">
-      <div class="title">Quantifying the joint effects of indoor design variables on occupants’ affective responses in residential buildings</div>
+      <div class="title">Integrating occupants’ affective responses into residential design decision-making: a predictive and multi-criteria approach </div>
       <div class="authors"><span class="author-me">Jin-Bin Im</span>, JoonOh Seo, Kyung-Tae Lee, Ju-Hyung Kim<sup>*</sup></div>
     </div>
   </div>  
@@ -54,11 +54,12 @@ permalink: /research/
   <div class="research-item">
    <div class="badge-spacer"></div>
     <div class="research-content">
-      <div class="title">Automated BIM design revision from residents' natural-language emotional feedback</div>
+      <div class="title">An affective distribution-aware framework for interior design revision from natural-language feedback</div>
       <div class="authors"><span class="author-me">Jin-Bin Im</span>, JoonOh Seo, Kyung-Tae Lee, Namhyuk Ham, Ju-Hyung Kim<sup>*</sup></div>
     </div>
   </div>
-
+  
+  <!-- not submitted yet
   <div class="research-item">
    <div class="badge-spacer"></div>
     <div class="research-content">
