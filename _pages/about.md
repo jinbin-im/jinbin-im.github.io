@@ -21,7 +21,7 @@ permalink: /
   <span style="color:#7b27d8;">Construction Management and Engineering.</span>
 </a></p>
   
-  <p>My academic work focuses on three key areas: <strong>1) requirement-centered AI for architectural design, which turns stakeholder requirements into spatial design proposals, <strong>2) design simulation using eXtended Reality (XR)</strong>, and <strong>3) Natural Language Processing (NLP) and Larage Language Model (LLLM)-based intelligent systems for design automation.</strong></p>
+  <p>My academic work focuses on three key areas: <strong>1) requirement-centered AI for architectural design, which turns stakeholder requirements into spatial design proposals,</strong> <strong>2) design simulation using eXtended Reality (XR)</strong>, and <strong>3) Natural Language Processing (NLP) and Larage Language Model (LLLM)-based intelligent systems for design automation.</strong></p>
 
   <p>Additionally, I hold research interests and published works in <strong>Construction, Project, and Program Management</strong> as well as <strong>Energy Management and Policy</strong>, focusing on enhancing <strong>operational efficiency and sustainability within the built environment.</strong></p>
   
