@@ -21,15 +21,17 @@ permalink: /
   <span style="color:#7b27d8;">Construction Management and Engineering.</span>
 </a></p>
   
-  <p>My academic work focuses on three key areas: <strong>1) optimizing spatial design based on human-centered requirements</strong>, <strong>2) design simulation using eXtended Reality (XR)</strong>, and <strong>3) Natural Language Processing (NLP) and Larage Language Model (LLLM)-based intelligent systems for design automation.</strong></p>
+  <p>My academic work focuses on three key areas: <strong>1) requirement-centered AI for architectural design, which turns stakeholder requirements into spatial design proposals, <strong>2) design simulation using eXtended Reality (XR)</strong>, and <strong>3) Natural Language Processing (NLP) and Larage Language Model (LLLM)-based intelligent systems for design automation.</strong></p>
 
   <p>Additionally, I hold research interests and published works in <strong>Construction, Project, and Program Management</strong> as well as <strong>Energy Management and Policy</strong>, focusing on enhancing <strong>operational efficiency and sustainability within the built environment.</strong></p>
   
-  <p>My current research focuses on <strong>automating spatial design revision through affective user requirement realignment using NLP and Optimal Transport theory</strong> to achieve minimal disruptive design changes within the BIM environment.</p>
+  <p>My current research focuses on the requirement twin, a model that keeps track of what each stakeholder needs, and how firmly, as a building project changes. In my PhD, I automated spatial design revision through affective user requirement realignment using NLP and Optimal Transport theory to achieve minimal disruptive design changes within the BIM environment. I am now extending this to AI that learns spatial layouts and generates designs from requirements.</p>
   
   <p><strong>Moving forward, my research aims to:</strong></p>
-  <p style="margin-left: 1.5rem; margin-bottom: 0.2rem;">• How to automate the architectural design process in XR environments to capture and reflect accurate user demands in real-time?</p>
-  <p style="margin-left: 1.5rem; margin-bottom: 0;">• How to construct a multi-agent framework for eliciting user intent from diverse requirements to automate user-centered architectural design?</p>
+  <p style="margin-left: 1.5rem; margin-bottom: 0.2rem;">• How to keep the requirements of multiple stakeholders in sync with BIM and construction data across the project life cycle?</p>
+  <p style="margin-left: 1.5rem; margin-bottom: 0;">• How to automate the architectural design process in XR environments to capture and reflect accurate user demands in real-time?</p>
+    <p style="margin-left: 1.5rem; margin-bottom: 0;">• How to construct a multi-agent framework for eliciting user intent from diverse requirements to automate user-centered architectural design?</p>
+
 </section>
 
 <section>
