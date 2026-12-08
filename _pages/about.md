@@ -54,7 +54,7 @@ permalink: /
 </section>
 
 <section id="publications" class="publications-section">
-  <h2>Paper</h2>
+  <h2>Publications</h2>
   
   <div class="bibliography">
     {% bibliography --file papers --template papers %}
